@@ -1,0 +1,27 @@
+# Secrets & CrunchDAO credentials (NEVER commit)
+.crunchdao/
+**/.crunchdao/
+*token*
+
+# Large datasets & generated predictions
+*.parquet
+**/*.parquet
+*.npy
+**/*.npy
+data/
+data/**
+datacrunch-2-moon/
+datacrunch-2-moon/**
+X.reduced.small/
+X.reduced.small/**
+y.reduced.small/
+y.reduced.small/**
+experiments/val_preds/
+sample_predictions.csv
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+**/*.pyc
+.ipynb_checkpoints/
